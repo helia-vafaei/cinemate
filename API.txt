@@ -1,0 +1,19 @@
+API Key: c531ff500e160bd8bd8dc838246a4d45
+
+Individual:
+https://api.themoviedb.org/3/movie/{movie_id}?api_key=c531ff500e160bd8bd8dc838246a4d45
+
+Now Playing:
+https://api.themoviedb.org/3/movie/now_playing?api_key=c531ff500e160bd8bd8dc838246a4d45
+
+Popular:
+https://api.themoviedb.org/3/movie/popular?api_key=c531ff500e160bd8bd8dc838246a4d45
+
+Top Rated:
+https://api.themoviedb.org/3/movie/top_rated?api_key=c531ff500e160bd8bd8dc838246a4d45
+
+Upcoming: 
+https://api.themoviedb.org/3/movie/upcoming?api_key=c531ff500e160bd8bd8dc838246a4d45
+
+Search:
+https://api.themoviedb.org/3/search/movie?api_key=c531ff500e160bd8bd8dc838246a4d45&query={movie_name}
